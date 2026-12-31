@@ -1,5 +1,5 @@
 /**
- * Sakayori Music Project (C) 2026
+ * Sakayori Music Project (C) 2027
  * Licensed under GPL-3.0 | See git history for contributors
  * 
  * Squiggly Slider - ported from mpvEx project
